@@ -1,24 +1,11 @@
 # Nikhil Darji — Portfolio
 
-A responsive single-page portfolio built with HTML, CSS and vanilla JavaScript.
+Static portfolio with a dark charcoal and lavender theme, responsive navigation, accessible dark/light mode and project case details. No build step needed.
 
-## Files
-- `index.html` — portfolio content and section structure
-- `style.css` — responsive layout, animations and violet theme
-- `script.js` — scroll progress, reveal animations and cursor glow
-- `Nikhil_Darji_Resume.pdf` — add Nikhil's latest resume PDF here (same folder)
+## Preview
+Open index.html in a browser. Included resume is the PDF provided during profile review; review and replace it with the updated resume when ready. The PDF contains contact details, so Nikhil should approve its public use before uploading it.
 
-## Run locally
-Open `index.html` in a browser, or use the VS Code Live Server extension.
+## Deploy
+Back up the existing GitHub repository. Upload index.html, style.css, script.js, favicon.png and README.md to the root of the GitHub Pages repository. Ensure the resume filename matches the link, or upload the approved provided PDF. Existing files need not be deleted. The HTML adds cache-busting query parameters to CSS and JS; update the version when editing them.
 
-## Deploy with GitHub Pages
-1. Create a repository named `Nikhil-Darji02.github.io` (or use an existing portfolio repo).
-2. Upload the files from this folder to the repository root.
-3. Add the resume PDF and name it exactly `Nikhil_Darji_Resume.pdf`.
-4. In GitHub: Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
-5. Wait for deployment, then open `https://nikhil-darji02.github.io`.
-
-## Before publishing
-- Verify all project repository URLs and LinkedIn URL.
-- Add the latest resume PDF.
-- Confirm the internship dates and academic details are accurate.
+PremiumIQ metrics and deployment URL are supplied by the resume; independent model testing and live URL verification are pending. Diagrams are conceptual, not screenshots. Sign language demo is pending. Confirm exact BrainyBeam name with internship certificate and IEEE metadata before publishing.
